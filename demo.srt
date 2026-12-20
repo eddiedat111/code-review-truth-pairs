@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:09,910
+Sixty code bugs. One reference truth for each. This is Code Review Truth Pairs, evaluation material for Telegraph's CODE REVIEW GENERAL intent.
+
+2
+00:00:09,910 --> 00:00:19,575
+A miner can sound confident and still wave dangerous code through. Reviewers need pairs that separate a real diagnosis from a polished non-answer.
+
+3
+00:00:19,575 --> 00:00:28,890
+Every row has four parts: a short prompt, the reference truth, a better chosen answer, and a rejected answer that says the code looks fine.
+
+4
+00:00:28,890 --> 00:00:43,335
+The cases cover division by zero, SQL injection, cross-site scripting, race conditions, unsafe deserialization, weak password hashing, shallow-copy mutation, and lexicographic sorting.
+
+5
+00:00:43,335 --> 00:00:55,045
+Go, Python, JavaScript, Java, C, C plus plus, Rust, and SQL. Small snippets, deterministic bugs, and standard fixes. No invented production data.
+
+6
+00:00:55,045 --> 00:01:04,195
+Provenance is declared synthetic in every row. That honesty matters: reviewers can judge the material for what it is, not for a story around it.
+
+7
+00:01:04,195 --> 00:01:12,140
+A deterministic evaluator ships with the batch. It measures concept coverage against the truth and penalizes looks-fine replies.
+
+8
+00:01:12,140 --> 00:01:23,405
+On all sixty pairs, the evaluator orders chosen above rejected. Pair accuracy is one hundred percent. A length-only baseline reaches seventy-one point seven percent.
+
+9
+00:01:23,405 --> 00:01:34,600
+I also made one real code-review request through the official Telegraph MCP package, version two point four point three, on Ethereum Sepolia through Anjoman escrow.
+
+10
+00:01:34,600 --> 00:01:43,770
+The request cost zero dollars and returned receipt zero x nine one seven f, ending c f zero b c. The dashboard recorded the same receipt.
+
+11
+00:01:43,770 --> 00:01:54,510
+The public repository contains the batch, evaluator, tests, redacted MCP evidence, and an unsigned upload preparation script. No keys are included.
+
+12
+00:01:54,510 --> 00:02:04,255
+The remaining step is wallet signing: sign the exact eval-pool message, upload the sixty rows, then submit under Mission Ten, Model Economy.
+
+13
+00:02:04,255 --> 00:02:11,465
+Code Review Truth Pairs: sixty small bugs, sixty explicit truths, and a check anyone can rerun.
